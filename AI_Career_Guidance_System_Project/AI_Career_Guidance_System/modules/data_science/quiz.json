@@ -1,0 +1,10 @@
+{
+    "question": "What is Python?",
+    "options": [
+        "Programming Language",
+        "Snake",
+        "Operating System",
+        "Browser"
+    ],
+    "answer": "Programming Language"
+}
